@@ -55,7 +55,7 @@ export default function Contact() {
       <main className="pt-32 pb-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Header */}
-          <h1 className="text-5xl font-bold text-primary mb-6 text-center">Get in Touch</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-6 text-center">Get in Touch</h1>
           <p className="text-center text-foreground/70 mb-16 max-w-2xl mx-auto">
             Have questions or want to learn more about New Mt Calvary? We'd love to hear from you!
           </p>
@@ -175,7 +175,7 @@ export default function Contact() {
               </Card>
 
               {/* Map */}
-              <Card className="p-6 overflow-hidden h-64">
+              <Card className="p-6 overflow-hidden h-48 sm:h-56 md:h-64">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3486.8!2d-90.234!3d32.234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8626e5f5f5f5f5f5%3A0x1f5f5f5f5f5f5f5f!2s1000%20New%20Mount%20Calvary%20Rd%2C%20Lake%2C%20MS%2039092!5e0!3m2!1sen!2sus!4v1234567890"
                   width="100%"

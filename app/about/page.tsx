@@ -11,7 +11,7 @@ export default function About() {
       <main className="pt-32 pb-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Header */}
-          <h1 className="text-5xl font-bold text-primary mb-12 text-center">Welcome to New Mt Calvary</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-12 text-center">Welcome to New Mt Calvary</h1>
 
           {/* Main Content */}
           <div className="prose prose-lg max-w-none dark:prose-invert mb-16">
@@ -52,25 +52,25 @@ export default function About() {
 
           {/* Photo Gallery */}
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-primary mb-8 text-center">Church Gallery</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-8 text-center">Church Gallery</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
               <Card className="overflow-hidden">
-                <img src="/gallery/IMG-20251112-WA0002.jpg" alt="Church gathering" className="w-full h-64 object-cover" />
+                <img src="/gallery/IMG-20251112-WA0002.jpg" alt="Church gathering" className="w-full h-48 sm:h-56 md:h-64 object-cover" />
               </Card>
               <Card className="overflow-hidden">
-                <img src="/gallery/IMG-20251112-WA0003.jpg" alt="Church community" className="w-full h-64 object-cover" />
+                <img src="/gallery/IMG-20251112-WA0003.jpg" alt="Church community" className="w-full h-48 sm:h-56 md:h-64 object-cover" />
               </Card>
               <Card className="overflow-hidden">
-                <img src="/gallery/IMG-20251112-WA0004.jpg" alt="Church fellowship" className="w-full h-64 object-cover" />
+                <img src="/gallery/IMG-20251112-WA0004.jpg" alt="Church fellowship" className="w-full h-48 sm:h-56 md:h-64 object-cover" />
               </Card>
               <Card className="overflow-hidden">
-                <img src="/gallery/IMG-20251112-WA0005.jpg" alt="Church event" className="w-full h-64 object-cover" />
+                <img src="/gallery/IMG-20251112-WA0005.jpg" alt="Church event" className="w-full h-48 sm:h-56 md:h-64 object-cover" />
               </Card>
               <Card className="overflow-hidden">
-                <img src="/gallery/IMG-20251112-WA0006.jpg" alt="Church service" className="w-full h-64 object-cover" />
+                <img src="/gallery/IMG-20251112-WA0006.jpg" alt="Church service" className="w-full h-48 sm:h-56 md:h-64 object-cover" />
               </Card>
               <Card className="overflow-hidden">
-                <img src="/gallery/IMG-20251112-WA0007.jpg" alt="Church worship" className="w-full h-64 object-cover" />
+                <img src="/gallery/IMG-20251112-WA0007.jpg" alt="Church worship" className="w-full h-48 sm:h-56 md:h-64 object-cover" />
               </Card>
             </div>
           </section>
@@ -78,15 +78,15 @@ export default function About() {
           {/* Pastor Bio */}
           <section className="bg-muted/50 rounded-lg p-8 mb-16">
             <h2 className="text-3xl font-bold text-primary mb-6 text-center">Leadership</h2>
-            <Card className="p-8">
+            <Card className="p-6 sm:p-8">
               <div className="text-center mb-6">
                 <img
                   src="https://cdn.builder.io/api/v1/image/assets%2Fe956acbb04e54fb896c83542bdb88b2d%2Fbf3cb25a5d8546af98e26713e25c16c7?format=webp&width=800&height=1200"
                   alt="Pastor Samuel Magee"
-                  className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  className="w-24 sm:w-32 h-24 sm:h-32 rounded-full mx-auto mb-4 object-cover"
                 />
-                <h3 className="text-2xl font-bold text-foreground">Pastor Samuel Magee</h3>
-                <p className="text-foreground/70">Spiritual Leader</p>
+                <h3 className="text-xl sm:text-2xl font-bold text-foreground">Pastor Samuel Magee</h3>
+                <p className="text-sm sm:text-base text-foreground/70">Spiritual Leader</p>
               </div>
               <p className="text-foreground/80 leading-relaxed text-center">
                 Pastor Samuel Magee brings years of faith, wisdom, and dedication to guiding our congregation in
