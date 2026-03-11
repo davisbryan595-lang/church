@@ -18,7 +18,7 @@ export default function SundaySchool() {
       <main className="pt-32 pb-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Header */}
-          <h1 className="text-5xl font-bold text-primary mb-6 text-center">Sunday School</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-6 text-center">Sunday School</h1>
           <p className="text-center text-foreground/70 mb-16 max-w-2xl mx-auto">
             Spiritual growth and fellowship for all ages. Join us every Sunday at 9:30 AM for Bible study and Christian education.
           </p>

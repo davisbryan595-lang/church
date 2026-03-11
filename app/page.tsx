@@ -15,26 +15,25 @@ export default function Home() {
 
       {/* Hero Section - Minimal */}
       <section
-        className="relative text-primary-foreground bg-cover bg-center bg-no-repeat"
+        className="relative text-primary-foreground bg-cover bg-center bg-no-repeat min-h-[280px] sm:min-h-[360px] md:min-h-[500px] lg:min-h-[600px] pt-16"
         style={{
           backgroundImage: "url('https://cdn.builder.io/api/v1/image/assets%2Fe956acbb04e54fb896c83542bdb88b2d%2Fb7b5b1337b31417f9d70063755718858?format=webp&width=800&height=1200')",
           aspectRatio: "16 / 9",
-          minHeight: "500px",
         }}
       >
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/55"></div>
         <div className="h-full flex flex-col items-center justify-center max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-          <p className="text-2xl text-white/90 mb-4 drop-shadow-md">Welcome to</p>
-          <h1 className="text-5xl md:text-7xl font-bold text-white mb-12 drop-shadow-lg">New Mt Calvary MBC</h1>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-lg">
+          <p className="text-lg sm:text-xl md:text-2xl text-white/90 mb-4 drop-shadow-md">Welcome to</p>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-white mb-8 sm:mb-12 drop-shadow-lg">New Mt Calvary MBC</h1>
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center w-full sm:w-auto px-2 sm:px-0">
+            <Button asChild size="lg" className="bg-white text-primary hover:bg-gray-100 shadow-lg text-sm sm:text-base">
               <Link href="/services">Join Us Sunday</Link>
             </Button>
             <Button
               asChild
               size="lg"
-              className="bg-white/20 text-white hover:bg-white/30 border border-white shadow-lg"
+              className="bg-white/20 text-white hover:bg-white/30 border border-white shadow-lg text-sm sm:text-base"
             >
               <a
                 href="https://www.google.com/maps/place/1000+New+Mt+Calvary+Rd,+Lake,+MS+39092"

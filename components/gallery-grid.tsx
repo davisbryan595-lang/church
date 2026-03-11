@@ -111,16 +111,17 @@ export function GalleryGrid() {
           <div className="relative max-w-4xl w-full max-h-screen flex flex-col" onClick={(e) => e.stopPropagation()}>
             <button
               onClick={() => setSelectedImage(null)}
-              className="absolute -top-10 right-0 text-white hover:text-gray-300 transition-colors"
+              className="absolute top-4 right-4 text-white hover:text-gray-300 transition-colors bg-black/50 hover:bg-black/70 rounded-full p-1"
+              aria-label="Close modal"
             >
-              <X className="w-8 h-8" />
+              <X className="w-6 h-6 sm:w-8 sm:h-8" />
             </button>
             <img
               src={selectedImage.url || "/placeholder.svg"}
               alt={selectedImage.alt}
               className="w-full h-auto rounded-lg object-cover max-h-[80vh]"
             />
-            <p className="text-white text-center mt-4 text-lg font-semibold">{selectedImage.category}</p>
+            <p className="text-white text-center mt-4 text-base sm:text-lg font-semibold">{selectedImage.category}</p>
           </div>
         </div>
       )}

@@ -18,7 +18,7 @@ export default function Sermons() {
       <main className="pt-32 pb-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Header */}
-          <h1 className="text-5xl font-bold text-primary mb-6 text-center">Sermons & Live Events</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-6 text-center">Sermons & Live Events</h1>
           <p className="text-center text-foreground/70 mb-16 max-w-2xl mx-auto">
             Access our sermons and learn about upcoming live events at New Mt Calvary. Stay connected with our spiritual community.
           </p>

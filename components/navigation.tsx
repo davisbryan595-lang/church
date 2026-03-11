@@ -82,34 +82,39 @@ export function Navigation() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
+        {/* Mobile Menu Overlay */}
         {isOpen && (
-          <div className="md:hidden pb-4 space-y-2">
-            <Link href="/" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Home
-            </Link>
-            <Link href="/about" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              About
-            </Link>
-            <Link href="/services" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Services
-            </Link>
-            <Link href="/sunday-school" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Sunday School
-            </Link>
-            <Link href="/bible-study" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Bible Study
-            </Link>
-            <Link href="/sermons" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Sermons
-            </Link>
-            <Link href="/gallery" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Gallery
-            </Link>
-            <Link href="/contact" className="block px-4 py-2 text-foreground hover:bg-muted rounded">
-              Contact
-            </Link>
-          </div>
+          <>
+            <div className="fixed inset-0 top-16 bg-black/50 md:hidden z-40" onClick={() => setIsOpen(false)} />
+            <div className="fixed top-16 left-0 right-0 bg-white dark:bg-slate-900 shadow-lg md:hidden z-40 max-h-[calc(100vh-64px)] overflow-y-auto">
+              <div className="px-4 py-4 space-y-2">
+                <Link href="/" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Home
+                </Link>
+                <Link href="/about" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  About
+                </Link>
+                <Link href="/services" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Services
+                </Link>
+                <Link href="/sunday-school" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Sunday School
+                </Link>
+                <Link href="/bible-study" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Bible Study
+                </Link>
+                <Link href="/sermons" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Sermons
+                </Link>
+                <Link href="/gallery" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Gallery
+                </Link>
+                <Link href="/contact" className="block px-4 py-2 text-foreground hover:bg-muted rounded" onClick={() => setIsOpen(false)}>
+                  Contact
+                </Link>
+              </div>
+            </div>
+          </>
         )}
       </div>
     </nav>
