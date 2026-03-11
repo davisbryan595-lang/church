@@ -15,10 +15,9 @@ export default function Home() {
 
       {/* Hero Section - Minimal */}
       <section
-        className="relative text-primary-foreground bg-cover bg-center bg-no-repeat min-h-[280px] sm:min-h-[360px] md:min-h-[500px] lg:min-h-[600px] pt-16"
+        className="relative text-primary-foreground bg-cover bg-center bg-no-repeat min-h-[320px] sm:min-h-[400px] md:min-h-[500px] lg:min-h-[600px] mt-16"
         style={{
           backgroundImage: "url('https://cdn.builder.io/api/v1/image/assets%2Fe956acbb04e54fb896c83542bdb88b2d%2Fb7b5b1337b31417f9d70063755718858?format=webp&width=800&height=1200')",
-          aspectRatio: "16 / 9",
         }}
       >
         {/* Overlay */}
